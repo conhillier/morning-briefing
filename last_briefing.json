@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-25T11:03:46.226102+00:00",
-    "headlines": [
-      "UK energy bills to soar 26% in January -- Energy bills will rise by **26%** for millions of households in January after a surge in gas prices sparked by the Iran",
-      "BBC reveals 490,000 Russian war deaths -- At least **490,334 Russian soldiers** have died since the start of the war in Ukraine in 2022, according to Russian gove",
-      "US to announce sweeping new tariffs today -- The US is preparing to announce plans for new tariffs on several countries as early as Wednesday, with China, the Europe",
-      "Huawei convicted on 10 counts in US trial -- Huawei has been found guilty of conspiracy to steal trade secrets and bank fraud, but not guilty of the more serious ove",
-      "China investigates Shanghai party chief Chen Jining -- Chinese Communist Party authorities are investigating Shanghai party secretary **Chen Jining** for suspected violations",
-      "NHS Grampian crisis becomes Swinney's gravest political test -- The NHS Grampian scandal has deepened into what Scotland political editor Glenn Campbell describes as potentially the mo",
-      "The Guardian reports that about 22 million UK households covered by the Ofgem price cap face bills averaging \u00a32,166 a year from January - the highest cap since early 2023 - with energy consultancy Cornwall Insight warning bills could remain around \u00a32,000 until end of 2027 if the Middle East conflict continues.",
-      "[CFO] Bank Rate raised 0.25 points to 4%, November 2026"
-    ]
-  },
-  {
     "date": "2026-11-26T10:40:05.695160+00:00",
     "headlines": [
       "UK net migration hits lowest level since 1997 -- UK net migration fell to **77,000** in the year ending June 2026, according to the Office for National Statistics. The O",
@@ -55,6 +42,20 @@
       "Spain faces political shift as far right gains ground",
       "[CFO] HMRC late payment interest rate rises from 24 November 2026",
       "[CFO] Companies House pauses profit and loss filing; mandates iXBRL from April 2028"
+    ]
+  },
+  {
+    "date": "2026-11-29T10:03:50.064309+00:00",
+    "headlines": [
+      "Spain votes in tight snap general election -- Polls have opened in Spain and voting is under way in a snap general election called by Socialist Prime Minister Pedro S",
+      "DWP confirms cyber-attack, services still down -- The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits and pensio",
+      "Myanmar military strikes kill dozens at wedding and school -- Air strikes by Myanmar's military have killed dozens of people across the country, including at a wedding venue and a sc",
+      "Duterte ICC murder trial opens Monday in The Hague -- The International Criminal Court opens the trial of former Philippines president Rodrigo Duterte on Monday for crimes ag",
+      "Taiwan opposition holds Taipei amid local election losses -- Taiwan's main opposition Kuomintang party held key mayoral seats in Taipei but posted significant losses elsewhere in cr",
+      "Swinney defends NHS Scotland over Grampian scandal -- First Minister John Swinney insisted that Scotland's NHS is \"fundamentally safe\" despite scrutiny following a leaked rep",
+      "Counter-terrorism police are monitoring British Security UK, a far-right group whose members pose as security guards, after 12 people were arrested in July over a 'potential serious threat' towards a 15,000-person Muslim gathering at Shrubland Hall in Barham, Suffolk.",
+      "[CFO] HMRC late payment interest rate rises from 24 November 2026",
+      "[CFO] Companies House pauses profit and loss filing for small companies"
     ]
   }
 ]
