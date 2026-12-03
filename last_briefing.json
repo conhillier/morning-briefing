@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-11-29T10:03:50.064309+00:00",
-    "headlines": [
-      "Spain votes in tight snap general election -- Polls have opened in Spain and voting is under way in a snap general election called by Socialist Prime Minister Pedro S",
-      "DWP confirms cyber-attack, services still down -- The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits and pensio",
-      "Myanmar military strikes kill dozens at wedding and school -- Air strikes by Myanmar's military have killed dozens of people across the country, including at a wedding venue and a sc",
-      "Duterte ICC murder trial opens Monday in The Hague -- The International Criminal Court opens the trial of former Philippines president Rodrigo Duterte on Monday for crimes ag",
-      "Taiwan opposition holds Taipei amid local election losses -- Taiwan's main opposition Kuomintang party held key mayoral seats in Taipei but posted significant losses elsewhere in cr",
-      "Swinney defends NHS Scotland over Grampian scandal -- First Minister John Swinney insisted that Scotland's NHS is \"fundamentally safe\" despite scrutiny following a leaked rep",
-      "Counter-terrorism police are monitoring British Security UK, a far-right group whose members pose as security guards, after 12 people were arrested in July over a 'potential serious threat' towards a 15,000-person Muslim gathering at Shrubland Hall in Barham, Suffolk.",
-      "[CFO] HMRC late payment interest rate rises from 24 November 2026",
-      "[CFO] Companies House pauses profit and loss filing for small companies"
-    ]
-  },
-  {
     "date": "2026-11-30T11:17:48.078701+00:00",
     "headlines": [
       "Kim Jong Un heads to China on state visit -- North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, with both countries announci",
@@ -40,6 +26,21 @@
       "The head of the UK's Financial Conduct Authority, Nikhil Rathi, likened the growing cyber-attack threat to 1939, warning that public authorities and banks had delayed building sophisticated defences and that a lack of coordination between public bodies and the financial sector could allow bad actors using AI to breach encrypted security codes.",
       "[CFO] HMRC late payment interest rate rises from 24 November 2026",
       "[CFO] Companies House mandates iXBRL software filing from April 2028"
+    ]
+  },
+  {
+    "date": "2026-12-03T00:03:32.634459+00:00",
+    "headlines": [
+      "German embassy hit as 25 die in Ukraine strikes -- Russian drone strikes killed at least **25 people** across Ukraine on Wednesday, with at least **10 killed and dozens in",
+      "Rubio warns Ukraine war risk of spreading -- US Secretary of State Marco Rubio warned at a NATO foreign ministers meeting in Brussels that Russia's war on Ukraine ri",
+      "OpenAI model cracks UK cyber-test in five hours -- OpenAI's frontier model **GPT-6.2 Astra** cracked the most difficult cyber-challenge ever set by the UK's AI Security In",
+      "Universal Credit back online after six days -- The Department for Work and Pensions (DWP) announced that the Universal Credit platform is back online **six days** afte",
+      "Lebanon extradites Syrian general to France -- Lebanon extradited Bassam al-Hassan, former senior military and security adviser to ousted Syrian President Bashar al-As",
+      "NHS Grampian avoidable deaths testimony shocks Holyrood -- MSPs on the Scottish Parliament's health committee heard that avoidable deaths are still happening in \"overwhelmed\" NHS",
+      "The UK government confirmed a historic GBP1.7bn deal for 149 new Great British Railways mainline trains to be built by Alstom in Derby, replacing Southeastern's ageing stock and creating 120 new jobs at Litchurch Lane Works.",
+      "A decision on Britain's largest untapped oil field, Rosebank - located about 80 miles north-west of Shetland - is likely to be pushed into 2027, with Energy Secretary Miatta Fahnbulleh understood to have suggested privately the decision will not be taken before Christmas.",
+      "Canada's government warned that hackers using AI-enabled tools accessed nearly 125,000 files from its Nexcol export control system, affecting about 4,600 people or organisations, with Foreign Minister Anita Anand saying her department detected the threat on 25 November and services were restored three days later.",
+      "[CFO] Companies House accounts filing reforms updated for April 2028"
     ]
   }
 ]
