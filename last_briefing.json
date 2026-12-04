@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-11-30T11:17:48.078701+00:00",
-    "headlines": [
-      "Kim Jong Un heads to China on state visit -- North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, with both countries announci",
-      "Duterte pleads not guilty at ICC trial -- Former Philippine President Rodrigo Duterte, 81, appeared in The Hague courtroom on Monday and pleaded not guilty to thr",
-      "Nvidia's Jensen Huang faces Congress this week -- Nvidia CEO Jensen Huang is set to testify before Congress this week for the first time since allegations of his affair w",
-      "Covert UAE-US drone strikes killing civilians in Somalia -- A Guardian investigation has revealed that the US and United Arab Emirates appear to be coordinating an intensive campai",
-      "US regulators seize United Fidelity Bank -- Federal regulators seized and shut down United Fidelity Bank, a small regional lender with branches in four states and t",
-      "Heavy rain brings rail and ferry chaos across Scotland -- Heavy rain is bringing travel disruption across Scotland with passengers facing speed restrictions and cancellations on",
-      "Pakistan's military announced it is sending troops to Saudi Arabia to help defend against Houthi attacks, days after officials met in Islamabad under the Mecca defence pact.",
-      "[CFO] HMRC late payment interest rate rises from 24 November 2026",
-      "[CFO] Companies House mandates iXBRL software filing from April 2028"
-    ]
-  },
-  {
     "date": "2026-12-01T18:53:00.603043+00:00",
     "headlines": [
       "Jensen Huang denies leaking secrets to China spy -- Nvidia chief executive Jensen Huang told a closed-door congressional hearing on Tuesday that he does not believe he gave",
@@ -40,6 +26,20 @@
       "The UK government confirmed a historic GBP1.7bn deal for 149 new Great British Railways mainline trains to be built by Alstom in Derby, replacing Southeastern's ageing stock and creating 120 new jobs at Litchurch Lane Works.",
       "A decision on Britain's largest untapped oil field, Rosebank - located about 80 miles north-west of Shetland - is likely to be pushed into 2027, with Energy Secretary Miatta Fahnbulleh understood to have suggested privately the decision will not be taken before Christmas.",
       "Canada's government warned that hackers using AI-enabled tools accessed nearly 125,000 files from its Nexcol export control system, affecting about 4,600 people or organisations, with Foreign Minister Anita Anand saying her department detected the threat on 25 November and services were restored three days later.",
+      "[CFO] Companies House accounts filing reforms updated for April 2028"
+    ]
+  },
+  {
+    "date": "2026-12-04T03:00:43.286558+00:00",
+    "headlines": [
+      "Russia strikes Kyiv shopping centre, five dead -- At least **five people were killed** in a strike on a Kyiv shopping centre on Thursday morning, as Russia maintained its",
+      "German embassy hit; Berlin to supply Ukraine missiles -- On Wednesday evening a Russian drone struck a busy street near Ukraine's National Opera House, killing **Oleksandr Melny",
+      "Rubio warns Ukraine war risk of spreading -- US Secretary of State **Marco Rubio** warned at a NATO foreign ministers meeting in Brussels that Russia's war on Ukrain",
+      "Tech giants urge urgent encryption upgrade over AI threat -- **OpenAI, Anthropic, Microsoft and Google** are among **eight** major tech firms calling for stronger standards of encry",
+      "Scottish Budget: landlord tax and private jet levy -- Finance Secretary **Jenny Gilruth** announced a \"landlord tax\" in Scotland's Budget for **2027-28**, to be levied by inc",
+      "Scotland freezes higher tax thresholds to plug gap -- Finance Secretary Jenny Gilruth said income tax thresholds for middle and higher earners would be frozen, raising about",
+      "India's parliament passed legislation to expand the lower house from 543 seats to as many as 850 for the first time in more than five decades, while reserving one-third of seats for women, though opposition parties warned the boundary redrawing process could benefit Modi's BJP strongholds in the north.",
+      "The NSA and UK NCSC warn organisations to implement post-quantum cryptography by 2031, with experts noting that AI could accelerate 'harvest now, decrypt later' attacks where stolen encrypted data is broken open in the future using quantum computing and AI.",
       "[CFO] Companies House accounts filing reforms updated for April 2028"
     ]
   }
