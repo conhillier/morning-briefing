@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-12-01T18:53:00.603043+00:00",
-    "headlines": [
-      "Jensen Huang denies leaking secrets to China spy -- Nvidia chief executive Jensen Huang told a closed-door congressional hearing on Tuesday that he does not believe he gave",
-      "Kim Jong Un begins first ever state visit to China -- North Korean leader Kim Jong Un arrived in Beijing on Tuesday aboard his private train for his first state visit to Chin",
-      "Spain's PP winner vows stable government, eyes Vox deal -- Spain's conservative People's Party leader Alberto Nunez Feijoo said he wants to turn his election victory into a \"stabl",
-      "Ford ends German car production after 100 years -- Ford has announced it will stop building cars at its flagship factory in Cologne, Germany, with production expected to c",
-      "Thames Water lenders submit final rescue plan -- Thames Water's lenders, operating as a consortium called London and Valley Water, have submitted what they describe as t",
-      "NHS Grampian whistleblower: deaths are tip of iceberg -- Surgeon Dr Mohammed Habib, who leaked a 2022 review concluding that **19** out of 45 deaths examined at Aberdeen Royal I",
-      "Canada's government warned that some public websites may temporarily go offline after detecting unauthorised activity it believes stems from hackers using AI-enabled tools, with Foreign Minister Anita Anand confirming a breach of the country's New Export Controls web-based system was first detected on 25 November and services restored by 28 November.",
-      "The head of the UK's Financial Conduct Authority, Nikhil Rathi, likened the growing cyber-attack threat to 1939, warning that public authorities and banks had delayed building sophisticated defences and that a lack of coordination between public bodies and the financial sector could allow bad actors using AI to breach encrypted security codes.",
-      "[CFO] HMRC late payment interest rate rises from 24 November 2026",
-      "[CFO] Companies House mandates iXBRL software filing from April 2028"
-    ]
-  },
-  {
     "date": "2026-12-03T00:03:32.634459+00:00",
     "headlines": [
       "German embassy hit as 25 die in Ukraine strikes -- Russian drone strikes killed at least **25 people** across Ukraine on Wednesday, with at least **10 killed and dozens in",
@@ -40,6 +25,19 @@
       "Scotland freezes higher tax thresholds to plug gap -- Finance Secretary Jenny Gilruth said income tax thresholds for middle and higher earners would be frozen, raising about",
       "India's parliament passed legislation to expand the lower house from 543 seats to as many as 850 for the first time in more than five decades, while reserving one-third of seats for women, though opposition parties warned the boundary redrawing process could benefit Modi's BJP strongholds in the north.",
       "The NSA and UK NCSC warn organisations to implement post-quantum cryptography by 2031, with experts noting that AI could accelerate 'harvest now, decrypt later' attacks where stolen encrypted data is broken open in the future using quantum computing and AI.",
+      "[CFO] Companies House accounts filing reforms updated for April 2028"
+    ]
+  },
+  {
+    "date": "2026-12-05T10:22:37.900771+00:00",
+    "headlines": [
+      "Militants seize hostages at Pakistan copper mine -- **Five people** were killed and **14 wounded** in a militant attack on the Reko Diq mining project in Chagai District, B",
+      "US F-16 downed in Strait of Hormuz -- An American **F-16 fighter jet** went down in the Strait of Hormuz on Friday, with its pilot rescued by a US drone boat.",
+      "Tunnel fire kills 26 in China's Fujian province -- At least **26 people** have died after a lorry caught fire inside the Jikeng Tunnel in Fujian province, China, according",
+      "US jobs unexpectedly fall by 6,000 in November -- The US economy unexpectedly shed **6,000 jobs** in November, while the unemployment rate fell to **4%**, according to ne",
+      "UK datacentre pipeline biggest in Europe -- Plans to build **140 datacentres** in the UK could leave the sector using more than half the electricity used by the who",
+      "Missing NHS Grampian meeting records branded 'unacceptable' -- Former First Minister Humza Yousaf has said it is \"unacceptable\" that the Scottish government cannot locate minutes of a",
+      "Nvidia CEO Jensen Huang admitted for the first time that his company's chips were smuggled into China during a Senate Banking Committee hearing, after which frustrated senators called for subpoenas to compel Nvidia's board members and Commerce Secretary Howard Lutnick to testify.",
       "[CFO] Companies House accounts filing reforms updated for April 2028"
     ]
   }
