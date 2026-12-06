@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-12-03T00:03:32.634459+00:00",
-    "headlines": [
-      "German embassy hit as 25 die in Ukraine strikes -- Russian drone strikes killed at least **25 people** across Ukraine on Wednesday, with at least **10 killed and dozens in",
-      "Rubio warns Ukraine war risk of spreading -- US Secretary of State Marco Rubio warned at a NATO foreign ministers meeting in Brussels that Russia's war on Ukraine ri",
-      "OpenAI model cracks UK cyber-test in five hours -- OpenAI's frontier model **GPT-6.2 Astra** cracked the most difficult cyber-challenge ever set by the UK's AI Security In",
-      "Universal Credit back online after six days -- The Department for Work and Pensions (DWP) announced that the Universal Credit platform is back online **six days** afte",
-      "Lebanon extradites Syrian general to France -- Lebanon extradited Bassam al-Hassan, former senior military and security adviser to ousted Syrian President Bashar al-As",
-      "NHS Grampian avoidable deaths testimony shocks Holyrood -- MSPs on the Scottish Parliament's health committee heard that avoidable deaths are still happening in \"overwhelmed\" NHS",
-      "The UK government confirmed a historic GBP1.7bn deal for 149 new Great British Railways mainline trains to be built by Alstom in Derby, replacing Southeastern's ageing stock and creating 120 new jobs at Litchurch Lane Works.",
-      "A decision on Britain's largest untapped oil field, Rosebank - located about 80 miles north-west of Shetland - is likely to be pushed into 2027, with Energy Secretary Miatta Fahnbulleh understood to have suggested privately the decision will not be taken before Christmas.",
-      "Canada's government warned that hackers using AI-enabled tools accessed nearly 125,000 files from its Nexcol export control system, affecting about 4,600 people or organisations, with Foreign Minister Anita Anand saying her department detected the threat on 25 November and services were restored three days later.",
-      "[CFO] Companies House accounts filing reforms updated for April 2028"
-    ]
-  },
-  {
     "date": "2026-12-04T03:00:43.286558+00:00",
     "headlines": [
       "Russia strikes Kyiv shopping centre, five dead -- At least **five people were killed** in a strike on a Kyiv shopping centre on Thursday morning, as Russia maintained its",
@@ -39,6 +24,18 @@
       "Missing NHS Grampian meeting records branded 'unacceptable' -- Former First Minister Humza Yousaf has said it is \"unacceptable\" that the Scottish government cannot locate minutes of a",
       "Nvidia CEO Jensen Huang admitted for the first time that his company's chips were smuggled into China during a Senate Banking Committee hearing, after which frustrated senators called for subpoenas to compel Nvidia's board members and Commerce Secretary Howard Lutnick to testify.",
       "[CFO] Companies House accounts filing reforms updated for April 2028"
+    ]
+  },
+  {
+    "date": "2026-12-06T10:02:12.942726+00:00",
+    "headlines": [
+      "IDF kills Hamas military chief in Gaza strike -- Israel killed the leader of Hamas's military wing in Gaza City in an overnight strike on Sunday, the Israel Defense Forc",
+      "Eight dead in Pakistan mine militant attack -- **Three foreign nationals** - one Australian and two South Africans - and **five Pakistanis** were killed in a militant",
+      "China tunnel fire kills 26 in Fujian -- A truck caught fire in a tunnel in the city of **Ningde** in **Fujian province**, China, around midnight, killing **26 p",
+      "MI6 chief warns of Russian AI cognitive warfare -- MI6 chief **Blaise Metreweli** warned of the \"potentially catastrophic risks\" of AI, including greater Russian use of co",
+      "OpenAI and Anthropic prompted NSA encryption warning -- **OpenAI and Anthropic** have said they were responsible for discoveries that prompted the US **National Security Agency",
+      "Ferguson Marine blocked from Corran Ferry bid -- The state-owned **Ferguson Marine** shipyard has been blocked from bidding to build the new **Corran Ferry**, BBC Scotla",
+      "Tech firms' exposure to Trump's White House ballroom renovation is set to draw particular scrutiny from Democrats taking control of Congress in January, with companies including Apple, Meta, Microsoft, Google, Amazon, Nvidia and Palantir among those that donated multi-million dollar sums to the project."
     ]
   }
 ]
