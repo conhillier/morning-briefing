@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-12-04T03:00:43.286558+00:00",
-    "headlines": [
-      "Russia strikes Kyiv shopping centre, five dead -- At least **five people were killed** in a strike on a Kyiv shopping centre on Thursday morning, as Russia maintained its",
-      "German embassy hit; Berlin to supply Ukraine missiles -- On Wednesday evening a Russian drone struck a busy street near Ukraine's National Opera House, killing **Oleksandr Melny",
-      "Rubio warns Ukraine war risk of spreading -- US Secretary of State **Marco Rubio** warned at a NATO foreign ministers meeting in Brussels that Russia's war on Ukrain",
-      "Tech giants urge urgent encryption upgrade over AI threat -- **OpenAI, Anthropic, Microsoft and Google** are among **eight** major tech firms calling for stronger standards of encry",
-      "Scottish Budget: landlord tax and private jet levy -- Finance Secretary **Jenny Gilruth** announced a \"landlord tax\" in Scotland's Budget for **2027-28**, to be levied by inc",
-      "Scotland freezes higher tax thresholds to plug gap -- Finance Secretary Jenny Gilruth said income tax thresholds for middle and higher earners would be frozen, raising about",
-      "India's parliament passed legislation to expand the lower house from 543 seats to as many as 850 for the first time in more than five decades, while reserving one-third of seats for women, though opposition parties warned the boundary redrawing process could benefit Modi's BJP strongholds in the north.",
-      "The NSA and UK NCSC warn organisations to implement post-quantum cryptography by 2031, with experts noting that AI could accelerate 'harvest now, decrypt later' attacks where stolen encrypted data is broken open in the future using quantum computing and AI.",
-      "[CFO] Companies House accounts filing reforms updated for April 2028"
-    ]
-  },
-  {
     "date": "2026-12-05T10:22:37.900771+00:00",
     "headlines": [
       "Militants seize hostages at Pakistan copper mine -- **Five people** were killed and **14 wounded** in a militant attack on the Reko Diq mining project in Chagai District, B",
@@ -36,6 +22,18 @@
       "OpenAI and Anthropic prompted NSA encryption warning -- **OpenAI and Anthropic** have said they were responsible for discoveries that prompted the US **National Security Agency",
       "Ferguson Marine blocked from Corran Ferry bid -- The state-owned **Ferguson Marine** shipyard has been blocked from bidding to build the new **Corran Ferry**, BBC Scotla",
       "Tech firms' exposure to Trump's White House ballroom renovation is set to draw particular scrutiny from Democrats taking control of Congress in January, with companies including Apple, Meta, Microsoft, Google, Amazon, Nvidia and Palantir among those that donated multi-million dollar sums to the project."
+    ]
+  },
+  {
+    "date": "2026-12-07T11:10:19.333445+00:00",
+    "headlines": [
+      "Eisenkot declares Israeli government to oust Netanyahu -- Opposition leader **Gadi Eisenkot** announced he had formed a governing coalition, telling Israel's president he had the",
+      "Zelensky warns Russia targets UK financial system -- Ukrainian President **Volodymyr Zelensky** warned that Russia \"hates\" the UK and will try to \"destroy\" its financial sys",
+      "LG Energy Solution hit by global cyberattack -- South Korea's largest battery maker, **LG Energy Solution (LGES)**, halted production at its factories worldwide after d",
+      "Japan's biggest 2026 IPO pulled after cyberattack -- **WHI Holdings**, a Tokyo-based developer of human resources software, postponed what would have been Japan's biggest IP",
+      "OpenAI boss calls for closer US government AI oversight -- **Sam Altman**, OpenAI's chief executive, said the US government wants to oversee AI companies' work on cryptography, ca",
+      "Murrell seeks swift proceeds-of-crime settlement -- Lawyers for disgraced former SNP chief executive **Peter Murrell** told the High Court in Edinburgh that he wants to set",
+      "India has attracted $20bn in investment in at least 12 semiconductor plants since 2021, but analysts say it is unlikely to close the gap with Taiwan or South Korea to emerge as a major global hub for advanced semiconductors any time soon."
     ]
   }
 ]
