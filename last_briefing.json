@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-12-05T10:22:37.900771+00:00",
-    "headlines": [
-      "Militants seize hostages at Pakistan copper mine -- **Five people** were killed and **14 wounded** in a militant attack on the Reko Diq mining project in Chagai District, B",
-      "US F-16 downed in Strait of Hormuz -- An American **F-16 fighter jet** went down in the Strait of Hormuz on Friday, with its pilot rescued by a US drone boat.",
-      "Tunnel fire kills 26 in China's Fujian province -- At least **26 people** have died after a lorry caught fire inside the Jikeng Tunnel in Fujian province, China, according",
-      "US jobs unexpectedly fall by 6,000 in November -- The US economy unexpectedly shed **6,000 jobs** in November, while the unemployment rate fell to **4%**, according to ne",
-      "UK datacentre pipeline biggest in Europe -- Plans to build **140 datacentres** in the UK could leave the sector using more than half the electricity used by the who",
-      "Missing NHS Grampian meeting records branded 'unacceptable' -- Former First Minister Humza Yousaf has said it is \"unacceptable\" that the Scottish government cannot locate minutes of a",
-      "Nvidia CEO Jensen Huang admitted for the first time that his company's chips were smuggled into China during a Senate Banking Committee hearing, after which frustrated senators called for subpoenas to compel Nvidia's board members and Commerce Secretary Howard Lutnick to testify.",
-      "[CFO] Companies House accounts filing reforms updated for April 2028"
-    ]
-  },
-  {
     "date": "2026-12-06T10:02:12.942726+00:00",
     "headlines": [
       "IDF kills Hamas military chief in Gaza strike -- Israel killed the leader of Hamas's military wing in Gaza City in an overnight strike on Sunday, the Israel Defense Forc",
@@ -34,6 +21,20 @@
       "OpenAI boss calls for closer US government AI oversight -- **Sam Altman**, OpenAI's chief executive, said the US government wants to oversee AI companies' work on cryptography, ca",
       "Murrell seeks swift proceeds-of-crime settlement -- Lawyers for disgraced former SNP chief executive **Peter Murrell** told the High Court in Edinburgh that he wants to set",
       "India has attracted $20bn in investment in at least 12 semiconductor plants since 2021, but analysts say it is unlikely to close the gap with Taiwan or South Korea to emerge as a major global hub for advanced semiconductors any time soon."
+    ]
+  },
+  {
+    "date": "2026-12-08T13:00:04.585515+00:00",
+    "headlines": [
+      "AfD wins German state for first time since WWII -- Lawmakers in Germany's eastern state of Saxony-Anhalt voted for AfD leader **Ulrich Siegmund** to become state premier,",
+      "Pentagon drafts Ukraine aid halt if shutdown hits -- US Defence Secretary **Pete Hegseth** has drafted a directive that would halt American support to Ukraine and withdraw t",
+      "Nvidia shares slide on affair-linked filing delay -- Nvidia shares fell on Monday by nearly **6%** after falling on Friday by nearly **8%** following the chipmaker's announc",
+      "Nvidia's secret Beijing deal aided Chinese AI labs -- A non-public agreement between Nvidia and Chinese antitrust regulators, struck as part of Nvidia's **$6.9 billion** acqu",
+      "UK bans under-16s from social media from May -- Children below the age of **16** in the UK will be barred from having social media accounts from **Wednesday 26 May**, t",
+      "Police officer jailed nine years for Shetland rapes -- Police officer **Carmichael John Williamson**, 32, has been jailed for **nine years** after being found guilty of raping",
+      "Ulrich Siegmund's AfD pledges for Saxony-Anhalt include deporting failed asylum seekers, launching 'citizen patrols' to back the police, and revising school history texts to de-emphasise the 'Third Reich' era, according to Al Jazeera.",
+      "Chuck Schumer announced he will not seek reelection in 2028, ending more than 50 years in public life, though he must first work to secure government funding before Friday's shutdown deadline.",
+      "[CFO] Small company profit and loss filing paused before April 2028"
     ]
   }
 ]
