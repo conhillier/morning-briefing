@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-12-09T14:29:20.291552+00:00",
-    "headlines": [
-      "Eisenkot seals ultra-Orthodox deal before confidence vote -- Israeli opposition leader **Gadi Eisenkot** has signed a coalition agreement with ultra-Orthodox Jewish party **United T",
-      "Houthi projectile strikes Riyadh's Kingdom Tower -- At least **13 people** were injured after the **Kingdom Tower** in Riyadh was damaged in an attack by Yemen's Houthi mov",
-      "Nvidia chips worth $2.5bn diverted to China -- The US Department of Justice has charged Chinese national **Shuwei \"Sam\" Shao** with working alongside two others to ill",
-      "Iran blamed for July cyber-attack on UK firm -- UK Security Minister **Dan Jarvis** has revealed that Iranian state actors \"highly likely\" carried out an offensive cybe",
-      "Anthropic bans Claude from cracking encryption -- Anthropic has banned the use of its **Claude** chatbot for research into cracking protections for secure communications",
-      "A83 boulder blown up, roads still closed -- Engineers from road management firm **Bear Scotland** carried out a controlled explosion to destroy a **300-tonne boulde",
-      "Rivian plans to roll out a \"point-to-point\" hands-free driving system to select vehicle owners beginning next week, available via its Autonomy+ package for a one-time payment of $2,500 or $49.99 a month, and also revealed a driverless rideshare vehicle it expects to deploy with Uber in 2028.",
-      "The Kingdom Tower struck by Houthis is 302 metres tall and houses the regional headquarters of the International Monetary Fund, a Four Seasons Hotel branch, and offices of several prominent financial and legal firms, according to NPR.",
-      "[CFO] Companies House accounts filing reforms updated for April 2028"
-    ]
-  },
-  {
     "date": "2026-12-10T16:35:20.503201+00:00",
     "headlines": [
       "Putin vows Ukraine conquest is 'inevitable' -- President Vladimir Putin told Russians at his annual marathon televised phone-in that the pace of the war in Ukraine is",
@@ -36,6 +22,20 @@
       "Trump announces Ukraine holiday ceasefire deal with Putin -- President Donald Trump said Friday that Russian President Vladimir Putin has agreed to a holiday ceasefire in the war on",
       "Huang testimony leaves US lawmakers deeply unsatisfied -- Nvidia boss **Jensen Huang** received fierce criticism from across the political divide after his latest appearance befo",
       "Ex-Police Scotland worker guilty of rape while victims slept -- **Derek Harvey**, 38, a former Police Scotland civilian worker, was found guilty of raping two women and sexually assaul"
+    ]
+  },
+  {
+    "date": "2026-12-12T16:43:17.058184+00:00",
+    "headlines": [
+      "Serbia factory blasts kill 11, injure 1,600 -- A series of explosions tore through the **Prva Iskra** defence manufacturing complex in **Baric**, a town southwest of *",
+      "Survivor recalls blast throwing him 1.5m backwards -- **Vukasin Djurovic**, who lives near Belgrade, told the BBC he initially thought there had been an earthquake before ano",
+      "Gaza baby saved after parents killed in strike -- Doctors in Gaza say they have successfully delivered a baby from his mother's womb shortly after she and her husband wer",
+      "Ryanair, Jet2 hit by data breach affecting 575,000 -- **Ryanair** said a data breach at third-party payment service **Apexx** had affected the personal information of about *",
+      "Puigdemont returns to Spain after nine years exile -- Former Catalan president **Carles Puigdemont** has returned to Spain after **nine years** in self-imposed exile, arrivin",
+      "UK nuclear agency suspends operations after cyber breach -- The **UK Atomic Energy Authority** confirmed a cybersecurity breach on Friday, saying it had discovered the incident ear",
+      "A US security researcher, Eaton Zveare, says he exploited flaws in six countries' immigration systems - including Nigeria, Ethiopia, Ghana, Zambia, Fiji and Sri Lanka - to access 830,000 international passports and over 400,000 visa applications, including apparent passports of the Duke and Duchess of Sussex and former PMs Boris Johnson and Tony Blair.",
+      "Premier Inn said it is investigating 'unauthorised access' to customers' booking information, while Gumtree said 'some data was copied' including contact details and account passwords in a protected format, as part of a wider wave of cyber-attacks also hitting Wizz Air and Nestle this week.",
+      "[CFO] Companies House accounts filing reforms updated for April 2028"
     ]
   }
 ]
