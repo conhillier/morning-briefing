@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-12-15T21:23:50.627615+00:00",
-    "headlines": [
-      "Russia-Ukraine war's largest prisoner swap begins -- Ukrainian President **Volodymyr Zelensky** said \"seriously ill and severely wounded\" people were among the Ukrainians wh",
-      "Putin tells G20 Russia open to Ukraine peace -- Russian President **Vladimir Putin** told the G20 in a rare video address from the Valdai presidential residence in nort",
-      "Burnham warns dangerous AI incident weeks away -- Prime Minister **Andy Burnham** warned reporters in Miami on Monday that \"it is clear we are potentially months, possibl",
-      "Sainsbury's Christmas food site hit by hack -- **Sainsbury's** has become the latest large retailer to be hit by a cyber-attack, with hackers accessing thousands of cu",
-      "Tesla self-driving approved across entire EU -- Tesla's assisted driving system has won approval from **European Union** governments, allowing the technology to be roll",
-      "SNP blocks Burnham's EV target cut -- Because changes to the mandate require approval from all four of the UK's governments and parliaments, the SNP's opposit",
-      "Morocco's King Mohammed VI appointed Zineb Bentahila as the country's first ambassador to Israel, marking a step toward closer ties days after Israeli Prime Minister Gadi Eisenkot - himself the son of Moroccan Jewish immigrants - took office."
-    ]
-  },
-  {
     "date": "2026-12-16T13:21:21.355657+00:00",
     "headlines": [
       "Trump closes G20 saying Putin wants a deal -- US President Donald Trump wrapped up the two-day G20 summit at his golf resort in Miami saying he had a \"gut feeling\" th",
@@ -50,6 +38,20 @@
       "Britain is being hit by more than 100 cyber-attacks a week affecting personal data, with the ICO recording 3,270 reported hacks in the first nine months of 2026 - almost surpassing the total for all of 2025 - making it likely the worst hacking year on record.",
       "US Commerce Secretary Howard Lutnick faced calls to resign at a fiery Senate Banking Committee hearing over his department's handling of Nvidia chip smuggling to China, with Democratic Senator Elizabeth Warren saying \"you seem to be a liability to national security\", while Nvidia's stock rose nearly 12% on Thursday.",
       "Israel's new Defence Minister Avigdor Lieberman will meet the US-led Board of Peace's High Representative for Gaza, Nickolay Mladenov, in Israel on Friday, as the new government under Prime Minister Gadi Eisenkot seeks to accelerate Trump's 20-point peace plan for Gaza.",
+      "[CFO] Bank Rate held at 4% in December 2026"
+    ]
+  },
+  {
+    "date": "2026-12-19T07:37:21.297060+00:00",
+    "headlines": [
+      "Ukraine strikes Crimean Bridge again -- Russia's Deputy Prime Minister Marat Khusnullin said **\"no critical damage was caused\"** and no injuries were reported.",
+      "Japan raises rates third time since 1989 -- The Bank of Japan raised its policy rate to **1.5%** from **1.25%**, marking the first time in **37 years** that Japan's",
+      "Google DeepMind researcher quits over AI risk -- Neel Nanda, a lead on Google DeepMind's mechanistic interpretability team and a staff research scientist, left the tech",
+      "AI tool Artex drives record UK cyber-attacks -- A new AI hacking tool called **Artex** appears to be driving an unprecedented surge in cyber-attacks, allowing low-skill",
+      "Anthropic tops $2 trillion market cap -- Shares of Anthropic closed up **12%** on Friday, lifting the AI company's market capitalisation above **$2 trillion** fo",
+      "Woman critically hurt at Glasgow Irn-Bru Carnival -- A **44-year-old woman** suffered life-threatening injuries on a ride at the **Irn-Bru Carnival** at the Scottish Event C",
+      "Families of miners still missing after a blast in eastern India have rejected a compensation offer of 10 million rupees ($108,234), vowing to 'leave only after taking the remains'.",
+      "The ICO received reports of 1,371 cyber incidents featuring personal data between July and September 2026, the highest number recorded since the watchdog started tracking the numbers in 2019, with the last three months of this year expected to be even worse.",
       "[CFO] Bank Rate held at 4% in December 2026"
     ]
   }
