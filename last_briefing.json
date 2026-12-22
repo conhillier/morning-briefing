@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-12-19T07:37:21.297060+00:00",
-    "headlines": [
-      "Ukraine strikes Crimean Bridge again -- Russia's Deputy Prime Minister Marat Khusnullin said **\"no critical damage was caused\"** and no injuries were reported.",
-      "Japan raises rates third time since 1989 -- The Bank of Japan raised its policy rate to **1.5%** from **1.25%**, marking the first time in **37 years** that Japan's",
-      "Google DeepMind researcher quits over AI risk -- Neel Nanda, a lead on Google DeepMind's mechanistic interpretability team and a staff research scientist, left the tech",
-      "AI tool Artex drives record UK cyber-attacks -- A new AI hacking tool called **Artex** appears to be driving an unprecedented surge in cyber-attacks, allowing low-skill",
-      "Anthropic tops $2 trillion market cap -- Shares of Anthropic closed up **12%** on Friday, lifting the AI company's market capitalisation above **$2 trillion** fo",
-      "Woman critically hurt at Glasgow Irn-Bru Carnival -- A **44-year-old woman** suffered life-threatening injuries on a ride at the **Irn-Bru Carnival** at the Scottish Event C",
-      "Families of miners still missing after a blast in eastern India have rejected a compensation offer of 10 million rupees ($108,234), vowing to 'leave only after taking the remains'.",
-      "The ICO received reports of 1,371 cyber incidents featuring personal data between July and September 2026, the highest number recorded since the watchdog started tracking the numbers in 2019, with the last three months of this year expected to be even worse.",
-      "[CFO] Bank Rate held at 4% in December 2026"
-    ]
-  },
-  {
     "date": "2026-12-20T07:48:43.097214+00:00",
     "headlines": [
       "Serbia seeks help after factory blast -- Serbia is seeking international assistance with an investigation into a massive explosion at a factory near Belgrade tha",
@@ -36,6 +22,18 @@
       "Two Saudi diplomats accused of rape flee UK -- Two Saudi diplomats accused of raping two women in London have reportedly fled the UK, with both suspects returning to S",
       "Glasgow carnival ride had prior safety warnings -- A safety alert about the type of fairground ride involved in Friday's serious accident at the Glasgow Irn-Bru Carnival w",
       "[CFO] Bank Rate held at 4% in December 2026"
+    ]
+  },
+  {
+    "date": "2026-12-22T08:39:21.912597+00:00",
+    "headlines": [
+      "US Congress passes sweeping AI chip export controls -- The US House passed landmark chip export legislation on **Monday in a 331-0 vote**, a day after the Senate unanimously p",
+      "China vows 'resolute measures' over chip export laws -- China has pledged to take **\"resolute measures to firmly safeguard its sovereignty, security and development interests\"*",
+      "EU condemns US chip law, cites sovereignty concerns -- Both the **European Commission and European Council** quickly criticised the adoption of the chip export bill, saying th",
+      "Zaporizhzhia civilians bear brunt of relentless Russian strikes -- Since the start of December, the southern Ukrainian city of Zaporizhzhia has faced relentless Russian attacks, with **49",
+      "UN warns South Sudan famine imminent by March -- A **UN-backed Famine Review Committee (FRC)** warned on Monday that famine is expected to hit several areas of South Sud",
+      "Swinney visits scandal-hit NHS Grampian hospitals -- First Minister **John Swinney** is set to visit **Aberdeen Royal Infirmary (ARI)** and **Dr Gray's Hospital in Elgin** t",
+      "[CFO] Companies House mandates iXBRL software filing from April 2028"
     ]
   }
 ]
