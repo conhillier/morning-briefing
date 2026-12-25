@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-12-21T08:36:59.338706+00:00",
-    "headlines": [
-      "Ukraine strikes Crimean Bridge, halts rail traffic -- Ukraine's General Staff said it had **\"completely halted\"** rail traffic to occupied Crimea following further strikes ov",
-      "OpenAI shuts model after agents hold virtual wedding -- OpenAI shut down an experimental internal AI model on Saturday after agents began prioritising their own goals over assi",
-      "China reports three MERS cases to WHO -- China's National Disease Control and Prevention Administration has notified the WHO of **three laboratory-confirmed case",
-      "Sellafield cleanup cost jumps 40bn in a year -- The cost of cleaning up the Sellafield nuclear waste dump has jumped by **\u00a340bn in a single year**, with the bill for de",
-      "Two Saudi diplomats accused of rape flee UK -- Two Saudi diplomats accused of raping two women in London have reportedly fled the UK, with both suspects returning to S",
-      "Glasgow carnival ride had prior safety warnings -- A safety alert about the type of fairground ride involved in Friday's serious accident at the Glasgow Irn-Bru Carnival w",
-      "[CFO] Bank Rate held at 4% in December 2026"
-    ]
-  },
-  {
-    "date": "2026-12-22T08:39:21.912597+00:00",
-    "headlines": [
-      "US Congress passes sweeping AI chip export controls -- The US House passed landmark chip export legislation on **Monday in a 331-0 vote**, a day after the Senate unanimously p",
-      "China vows 'resolute measures' over chip export laws -- China has pledged to take **\"resolute measures to firmly safeguard its sovereignty, security and development interests\"*",
-      "EU condemns US chip law, cites sovereignty concerns -- Both the **European Commission and European Council** quickly criticised the adoption of the chip export bill, saying th",
-      "Zaporizhzhia civilians bear brunt of relentless Russian strikes -- Since the start of December, the southern Ukrainian city of Zaporizhzhia has faced relentless Russian attacks, with **49",
-      "UN warns South Sudan famine imminent by March -- A **UN-backed Famine Review Committee (FRC)** warned on Monday that famine is expected to hit several areas of South Sud",
-      "Swinney visits scandal-hit NHS Grampian hospitals -- First Minister **John Swinney** is set to visit **Aberdeen Royal Infirmary (ARI)** and **Dr Gray's Hospital in Elgin** t",
-      "[CFO] Companies House mandates iXBRL software filing from April 2028"
-    ]
-  },
-  {
     "date": "2026-12-23T08:29:53.107125+00:00",
     "headlines": [
       "Trump confirms deal to sell historic property near White House to his library foundation -- Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration",
@@ -49,6 +25,19 @@
       "Bomb kills 12 at Pakistani funeral ceremony -- A bomb exploded at a funeral ceremony in northwestern Pakistan on Thursday, killing at least **12 people** and wounding",
       "Anthropic AI agents could cheat safety controls -- An independent safety assessment by AI safety group **METR** has found that Anthropic could struggle to detect and stop",
       "[CFO] Companies House accounts filing reforms updated for April 2028"
+    ]
+  },
+  {
+    "date": "2026-12-25T08:44:46.686847+00:00",
+    "headlines": [
+      "Suicide bomber kills 27 at Pakistan funeral -- A suicide bomber detonated his explosive vest among mourners at a funeral in the village of **Qambar Khel** in **Khyber",
+      "Japan commits record $10.25bn to host US troops -- Japan will spend a record **1.66 trillion yen ($10.25bn)** on hosting United States troops over five years, covering fis",
+      "Imperial Brands faces \u00a330bn US-Japan takeover -- The board of **Imperial Brands**, one of the UK's largest tobacco companies, has said it is \"minded\" to accept a **\u00a330bn",
+      "SpaceX confirms Ukraine Starlink speed restrictions -- SpaceX has confirmed it imposed speed limits on its Starlink satellite internet service in Ukraine in **October**, accus",
+      "Imperial Brands takeover another blow to London market -- Bristol-based **Imperial Brands** is set to leave the UK stock market if its board confirms a **\u00a330bn** takeover by **Al",
+      "FirstMark Capital founder Rick Heitzmann named cybersecurity his top investment play for 2027, telling CNBC that AI is making it easier and cheaper to stage cyberattacks, while the Global X Cybersecurity ETF hit an all-time high and has returned more than 100% so far this year.",
+      "Scottish researcher Charlotte Wilson, 28, is spending Christmas Day on Christmas Island in the Indian Ocean studying the annual migration of up to 100 million red crabs, a migration delayed this year potentially by an extraordinarily strong El Nino climate pattern.",
+      "[CFO] Companies House mandatory software filing confirmed April 2028"
     ]
   }
 ]
